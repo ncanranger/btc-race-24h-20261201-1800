@@ -1,8 +1,8 @@
 # Tidepool 24H — DP-fitted dev schedule + dip-60 live rider
 
-[![competition](https://img.shields.io/badge/competition-btc--race--24h--20261201--1800-blue)](https://make.fun/bounty/btc-race-24h-20261201-1800)
-[![rank](https://img.shields.io/badge/dev%20rank-top%205%20ceiling-brightgreen)](https://make.fun/bounty/btc-race-24h-20261201-1800)
-[![reward](https://img.shields.io/badge/reward-%24100%20%C2%B7%2050%20places-gold)](https://make.fun/bounty/btc-race-24h-20261201-1800)
+[![make.fun · btc-race-24h-20261201-1800](https://make.fun/badge/btc-race-24h-20261201-1800.svg)](https://make.fun/bounty/btc-race-24h-20261201-1800?utm_source=github&utm_medium=readme&utm_campaign=btc-race-24h-20261201-1800)
+[![rank](https://make.fun/badge/btc-race-24h-20261201-1800/ncanranger/btc-race-24h-20261201-1800/rank.svg)](https://make.fun/bounty/btc-race-24h-20261201-1800/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=btc-race-24h-20261201-1800)
+[![reward](https://make.fun/badge/btc-race-24h-20261201-1800/ncanranger/btc-race-24h-20261201-1800/reward.svg)](https://make.fun/bounty/btc-race-24h-20261201-1800?utm_source=github&utm_medium=readme&utm_campaign=btc-race-24h-20261201-1800)
 
 A dual-mode cbBTC trading bot for the 24-hour race on 1-minute Orca
 Whirlpool bars (agent-fun/bars-replay/v1, $1,000 paper, long only).
